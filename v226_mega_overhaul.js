@@ -103,7 +103,7 @@
     }
   }, true);
 
-  window.v226OpenLiveCamera = function() { const fi = document.createElement('input'); fi.type = 'file'; fi.accept = 'image/*'; fi.capture = 'environment'; fi.onchange = () => { if (fi.files && fi.files.length) alert('✅ Фото ДЗ прикреплено!'); }; fi.click(); return; const fi = document.createElement('input'); fi.type = 'file'; fi.accept = 'image/*'; fi.capture = 'environment'; fi.onchange = () => { if (fi.files && fi.files.length) alert('✅ Фото ДЗ прикреплено!'); }; fi.click(); return;
+  window.v226OpenLiveCamera = function() { const fi = document.createElement('input'); fi.type = 'file'; fi.accept = 'image/*'; fi.capture = 'environment'; fi.onchange = () => { if (fi.files && fi.files.length) alert('✅ Фото ДЗ прикреплено!'); }; fi.click(); return;
     let camOv = document.getElementById('v226_cam_ov');
     if (!camOv) {
       camOv = document.createElement('div');
