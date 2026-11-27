@@ -119,3 +119,32 @@
     });
   }, 220);
 })();
+(function(){
+  const scrollDrawerCss = document.createElement('style');
+  scrollDrawerCss.textContent = `
+    #v11_drawer {
+      overflow-y: auto !important;
+      overflow-x: hidden !important;
+      -webkit-overflow-scrolling: touch !important;
+      touch-action: pan-y !important;
+      max-height: 100vh !important;
+      height: 100vh !important;
+      padding-bottom: 70px !important;
+      box-sizing: border-box !important;
+    }
+  `;
+  (document.head || document.documentElement).appendChild(scrollDrawerCss);
+
+  setInterval(() => {
+    const drawer = Array.from(document.querySelectorAll('div')).find(d => /Меню\s*•\s*Знание 3D/i.test(d.textContent || '') && d.clientWidth > 140 && d.clientWidth < 390);
+    if (drawer) {
+      drawer.style.setProperty('overflow-y', 'auto', 'important');
+      drawer.style.setProperty('overflow-x', 'hidden', 'important');
+      drawer.style.setProperty('-webkit-overflow-scrolling', 'touch', 'important');
+      drawer.style.setProperty('touch-action', 'pan-y', 'important');
+      drawer.style.setProperty('height', '100vh', 'important');
+      drawer.style.setProperty('max-height', '100vh', 'important');
+      drawer.style.setProperty('padding-bottom', '70px', 'important');
+    }
+  }, 220);
+})();
