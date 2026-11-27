@@ -1,0 +1,11 @@
+*.apk
+*.idsig
+*.keystore
+*.dex
+apk_c/
+apk_p/
+olymp_app/
+parent_pro/
+.cache/
+.local/
+.npm/
