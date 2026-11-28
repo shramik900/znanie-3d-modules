@@ -22,7 +22,7 @@ tail_mods = [
   'v201_antijump_and_icons.js', 'v203_qa_integrity_guard.js', 'v204_sms_filter_and_icons.js',
   'v205_detailed_activity_log.js', 'v210_qa_hint_filter.js', 'v212_sync_grade_and_clean.js',
   'v213_all_16_subjects_qa.js', 'v214_sync_notebook_and_errors.js', 'v216_online_offline_log.js',
-  'v226_white_ticket_card.js', 'v228_parent_tile_control.js', 'v232_pro_visual_polish.js',
+  'v226_white_ticket_card.js', 'v242_guaranteed_cards.js', 'v228_parent_tile_control.js', 'v232_pro_visual_polish.js',
   'v236_final_polish.js', 'v227_full_self_audit.js'
 ]
 
@@ -88,9 +88,9 @@ def build_apk(orig_apk, dex_bytes, is_p, out_apk):
     subprocess.run(('apksigner','sign','--ks',f"{home}/olymp_app/debug.keystore",'--ks-pass','pass:android','--out',out_apk,a), check=True)
     print(f"{GRN}🏆 НОВЫЙ ДОКТОР-СБОРЩИК v240.0 ГОТОВ: {out_apk}{RST}")
 
-build_apk(f'{out_dir}/Znanie_3D_Child_v33.apk', dex_c, False, f'{out_dir}/Znanie_3D_Child_v240.0.apk')
-build_apk(f'{out_dir}/Znanie_3D_Parent_v33.apk', dex_p, True, f'{out_dir}/Znanie_3D_Parent_v240.0.apk')
+build_apk(f'{out_dir}/Znanie_3D_Child_v33.apk', dex_c, False, f'{out_dir}/Znanie_3D_Child_v242.0.apk')
+build_apk(f'{out_dir}/Znanie_3D_Parent_v33.apk', dex_p, True, f'{out_dir}/Znanie_3D_Parent_v242.0.apk')
 
 for f in glob.glob(f'{out_dir}/*.apk'):
-    if not any(tag in os.path.basename(f) for tag in ('v240.0.apk', 'v33.apk')):
+    if not any(tag in os.path.basename(f) for tag in ('v242.0.apk', 'v33.apk')):
         os.remove(f)
