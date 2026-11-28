@@ -10,10 +10,12 @@ def su(cmd):
 def keep_awake(enable):
     if enable:
         su("svc power stayon true")
-        su("settings put system screen_off_timeout 1800000")
+        su("settings put global stay_on_while_plugged_in 7")
+        su("settings put system screen_off_timeout 2147483647")
         su("input keyevent 224")
     else:
         su("svc power stayon false")
+        su("settings put global stay_on_while_plugged_in 0")
         su("settings put system screen_off_timeout 60000")
 
 def find_apks_and_pkgs():
