@@ -8,7 +8,7 @@ echo -e "${YLW}=== ЭТАП 1: ПРОВЕРКА ВСЕГО КОДА И СИНХ�
 bash ~/autofix.sh || { echo -e "${RED}❌ Ошибка на этапе проверки кода!${RST}"; exit 1; }
 
 echo -e "${YLW}=== ЭТАП 2: СБОРКА И ПРОВЕРКА ПОДПИСИ ОБОИХ APK ===${RST}"
-python ~/build_v220.py || { echo -e "${RED}❌ Ошибка сборки APK!${RST}"; exit 1; }
+python ~/doctor_v240.py || { echo -e "${RED}❌ Ошибка сборки APK!${RST}"; exit 1; }
 
 echo -e "${YLW}=== ЭТАП 3: СКВОЗНОЙ РОБОТ-ТЕСТ ОБОИХ ПРИЛОЖЕНИЙ НА ЭКРАНЕ ===${RST}"
 bash ~/master_robot.sh

@@ -84,7 +84,7 @@ def main():
         for attempt in range(1, 4):
             print(f"\n{YLW}🔄 ЦИКЛ ПОЛНОЙ ПРОВЕРКИ И АВТО-РЕМОНТА №{attempt} (экран не выключается)...{RST}")
             subprocess.run(['bash', f'{home}/autofix.sh'], check=False)
-            subprocess.run(['python', f'{home}/build_v220.py'], check=False)
+            subprocess.run(['python', f'{home}/doctor_v240.py'], check=False)
             c_apk, c_pkg, p_apk, p_pkg = find_apks_and_pkgs()
             if run_full_check("РЕБЁНОК (CHILD)", c_apk, c_pkg) and run_full_check("РОДИТЕЛЬ (PARENT)", p_apk, p_pkg):
                 print(f"\n{GRN}🏆 ВСЁ АБСОЛЮТНО ПРОВЕРЕНО ОТ А ДО Я — ОБА ПРИЛОЖЕНИЯ ГОТОВЫ И РАБОТАЮТ БЕЗ ОШИБОК!{RST}")
