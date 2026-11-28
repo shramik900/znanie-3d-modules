@@ -63,3 +63,4 @@ git add v*.js clean_*.js live_sync_pro.js *.py *.sh .gitignore 2>/dev/null && \
 git commit -m "Clean verified code (0 errors) $(date '+%Y-%m-%d %H:%M')" 2>/dev/null && \
 git push --force origin main 2>/dev/null && \
 echo -e "${GRN}☁️ Чистый проверенный код без ошибок перезаписан в GitHub (shramik900/znanie-3d-modules)!${RST}"
+exit 0
